@@ -1,6 +1,7 @@
 # TransitEase Dubai — Long-Layover Passenger Experience & Cultural Hub Rollout
 
-**Role:** PMO & Business Analyst | **Framework:** Hybrid (Predictive PMO + Agile) | **Duration:** 10 Weeks  
+**Role:** PMO & Business Analyst | **Type:** Concept Case Study | **Framework:** Hybrid (Predictive PMO + Agile) | **Duration:** 16-Week Terminal 3 Pilot
+
 **Credentials:** PSM I® (Scrum.org) · PMI Kickoff™ Predictive · One Million Prompters (Dubai Future Foundation)
 
 ---
