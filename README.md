@@ -25,3 +25,4 @@ During a 15-hour layover in Abu Dhabi flying from Munich to Delhi, two passenger
 5. **Weekly Status Report** — Mid-rollout tracking (Week 6 pilot progress, budget variance, and issue resolution)
 6. **Project Closure Checklist** — Formal stakeholder sign-off, lessons learned, and BAU operations handover
 7. **Executive Case Study Deck** — 10-slide visual presentation summarizing the full rollout
+8. **Burndown Chart** - Overview of Hours required for the collective tasks.
