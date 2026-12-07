@@ -25,5 +25,5 @@ During a 15-hour layover in Abu Dhabi flying from Munich to Delhi, two passenger
 4. **RAID Risk Worksheet** — Probability/Impact matrix and response plans (`Mitigate`, `Transfer`, `Avoid`, `Accept`)
 5. **Weekly Status Report** — Mid-rollout tracking (Week 6 pilot progress, budget variance, and issue resolution)
 6. **Project Closure Checklist** — Formal stakeholder sign-off, lessons learned, and BAU operations handover
-7. **Executive Case Study Deck** — 10-slide visual presentation summarizing the full rollout
+7. **Executive Case Study Deck (12 Slides)** — Visual walkthrough covering business case, As-Is/To-Be process flows, Jira user stories, 5-milestone pilot schedule, RAID matrix, RACI map, and real-world change & vendor escalation
 8. **Burndown Chart** - Overview of Hours required for the collective tasks.
